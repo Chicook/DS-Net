@@ -16,3 +16,5 @@ lib/pointgroup_ops/build
 lib/Pointnet2/
 *.pth
 
+config.bat
+node_modules
